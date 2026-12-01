@@ -1,11 +1,9 @@
 ![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
 
 <h1 align="center">Hi 👋, I'm ZAKARIA EL BIDALI</h1>
-<h3 align="center">I am a university student majoring in computer science</h3>
+<h3 align="center">Developer who loves building cool stuff</h3>
 
-[![](https://visitcount.itsvg.in/api?id=zakaria12e&icon=0&color=0)](https://visitcount.itsvg.in)
-
-- ⚡ Fun fact **I am Funny**
+- ⚡ Fun fact: **I turn coffee into code ☕→💻**
 
 <h3 align="left">Connect with me:</h3>
   <a href="mailto:zakaria1212@gmail.com">
