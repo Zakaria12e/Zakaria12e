@@ -1,9 +1,9 @@
 ![MasterHead](https://1.bp.blogspot.com/-7A4WynwLsMw/XbBpCXG8fHI/AAAAAAAAMt4/uOa1bpLskYgrwGbllhSu2SDj_Mig8SXJQCLcBGAsYHQ/s1600/2000_600px.gif)
 
-<h1 align="center">Hi 👋, I'm ZAKARIA EL BIDALI</h1>
+<h1 align="center">Heyyyy, I'm ZAKARIA EL BIDALI</h1>
 <h3 align="center">Developer who loves building cool stuff</h3>
 
-- ⚡ Fun fact: **I turn coffee into code ☕→💻**
+- Fun fact: **I turn coffee into code**
 
 <h3 align="left">Connect with me:</h3>
   <a href="mailto:zakaria1212@gmail.com">
